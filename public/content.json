@@ -356,6 +356,17 @@
         "mapUrl": "Calle Emiliano Zapata, 5 de Mayo L1, Miguel Hidalgo, 62585 Temixco, Mor.",
         "color": "#E53935",
         "tipo": "Para llevar"
+      },
+      {
+        "name": "Cd. Madero",
+        "address": "Blvd. Licenciado Adolfo López Mateos 200 poniente-interior, Unidad Nacional, 89410",
+        "hours": {
+          "weekday": "Lun - Mie: 12:00 a 9:00 pm  Jue- Vie: 12:00 a 10:00pm ",
+          "weekend": "Sab: 10:00 a 10:00pm  Dom: 10:00 a 8:00pm"
+        },
+        "mapUrl": "https://www.google.com/maps/place/Ke+Tomate+Cd.+Madero/@22.2703866,-97.8484515,17z/data=!3m1!4b1!4",
+        "color": "#E53935",
+        "tipo": "Para llevar"
       }
     ]
   },
